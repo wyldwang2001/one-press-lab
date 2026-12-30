@@ -1,0 +1,220 @@
+{
+  "index": [
+    {
+      "key": "policy",
+      "query": "independent driver boundaries",
+      "receiptId": "qr_3de0e86f88564761a0554883",
+      "citation": "sha256-82a7d86b3cd7a25a16ea067400af6ba18f93da76f7dbc182bc12edae7d3256c1",
+      "documents": [
+        {
+          "id": "sha256-096abbc64655795654c026a38fcdec9016b31352af42fd14fc9a25c03cb10f67",
+          "record": "contract",
+          "start": 0,
+          "end": 1390
+        }
+      ]
+    },
+    {
+      "key": "one",
+      "query": "\"one tap overlap\"",
+      "receiptId": "qr_e195bedd44554cff95439219",
+      "citation": "sha256-4743984282d4d96aea7849799e5bbd884f206ef1c07f403880185d5efd9d8ae9",
+      "documents": [
+        {
+          "id": "sha256-37b326c94a5d8ede1e39bbcfcf86996a52f6e7ab242d8bff79a3b2a96bcb9e65",
+          "record": "fixed",
+          "start": 0,
+          "end": 602
+        },
+        {
+          "id": "sha256-59573a50b8e1cf05283da63664dff9c8363918eda263faa7f01d2a0f3aa44a80",
+          "record": "once",
+          "start": 0,
+          "end": 696
+        }
+      ]
+    },
+    {
+      "key": "speed",
+      "query": "\"second tap\"",
+      "receiptId": "qr_5b644101060144619470f8d0",
+      "citation": "sha256-873e016a7f21d14dc426f97b30ea5ff36f319043e0da3bae28aeda5d739afe0f",
+      "documents": [
+        {
+          "id": "sha256-cecafe3b5543a40f4718a534d79c8a3fc831fb3ce255a17eb5987eff4f5726b9",
+          "record": "later",
+          "start": 0,
+          "end": 839
+        },
+        {
+          "id": "sha256-bb4ff309c663128e899f0d507a868aa1456bfebb04ff512d42967cc3dbc87721",
+          "record": "pair",
+          "start": 0,
+          "end": 798
+        },
+        {
+          "id": "sha256-ded66d63ef3c438ff0652ad8fd5c5a09a0e873f31e60badeb278c3846db63eeb",
+          "record": "guard",
+          "start": 0,
+          "end": 872
+        }
+      ]
+    },
+    {
+      "key": "device",
+      "query": "\"mouse click on the overlapping buttons\"",
+      "receiptId": "qr_0fbc06f044894ba4a8239afa",
+      "citation": "sha256-04bbe9095bf523f5095c7aef420813f8d6518233005de794fcf2c91a2783900d",
+      "documents": [
+        {
+          "id": "sha256-7a215792ce45a9b66902bd8b10fe5cbf45ebeb533c033d3a9ce201214ba473a5",
+          "record": "mouse",
+          "start": 0,
+          "end": 590
+        }
+      ]
+    },
+    {
+      "key": "cancel",
+      "query": "\"mouse release outside\"",
+      "receiptId": "qr_eec907808753406cbb7b9eb5",
+      "citation": "sha256-a7a63f0a0c029b6a7f583bcbf5e09100d34d2bdd9ad6ecd8bb85b0ddb49188a1",
+      "documents": [
+        {
+          "id": "sha256-9337535cd45f79b886a4455ba39289717cafd8167998fc417493ebeac47ba4ca",
+          "record": "cancel",
+          "start": 0,
+          "end": 502
+        },
+        {
+          "id": "sha256-ca985aac025777c15d40f09ef92b4ebdd08ad0f37cea24c615004634ae743ca6",
+          "record": "leave",
+          "start": 0,
+          "end": 556
+        }
+      ]
+    },
+    {
+      "key": "keys",
+      "query": "keyboard activations",
+      "receiptId": "qr_0f9204f3a36049f587f96e51",
+      "citation": "sha256-0d394541178dc9e793a254e1d625c8dcf24b32ad90d66a09aad78842394361f7",
+      "documents": [
+        {
+          "id": "sha256-3f73c97d80f0935cb46847c1f9f9204c73d36483bc7410ea7b27537d75ee4ab0",
+          "record": "enter",
+          "start": 0,
+          "end": 718
+        },
+        {
+          "id": "sha256-4d8c8badecfc5defeb28d7916497ae6277bd6660829449ebf224c21cef320b37",
+          "record": "space",
+          "start": 0,
+          "end": 704
+        }
+      ]
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "c-once",
+      "result": "crossed",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-once",
+      "result": "crossed",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-fixed",
+      "result": "correct",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-fixed",
+      "result": "correct",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-pair",
+      "result": "pair",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-pair",
+      "result": "pair",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-guard",
+      "result": "ignored",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-guard",
+      "result": "ignored",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-later",
+      "result": "pair",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-later",
+      "result": "pair",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-mouse",
+      "result": "correct",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-mouse",
+      "result": "correct",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-leave",
+      "result": "early",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-leave",
+      "result": "early",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-cancel",
+      "result": "canceled",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-cancel",
+      "result": "canceled",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-enter",
+      "result": "pair",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-enter",
+      "result": "pair",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "c-space",
+      "result": "pair",
+      "withoutBoundaries": "unknown"
+    },
+    {
+      "id": "w-space",
+      "result": "pair",
+      "withoutBoundaries": "unknown"
+    }
+  ]
+}

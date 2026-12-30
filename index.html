@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>One press · Did that second button get a second tap?</title>
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="contract.js"></script>
+  <script defer src="observations.js"></script>
+  <script defer src="lab.js"></script>
+</head>
+<body>
+<main>
+  <header><b><span aria-hidden="true">◒</span> One press</b><span>Browser field notes &nbsp; / &nbsp; 01</span></header>
+  <section class="opening">
+    <h1>Two buttons.<br>How many taps?</h1>
+    <p>Try to open the ticket without stamping it. In our touch tests, the very tap that revealed the next button also pressed it.</p>
+  </section>
+  <div class="spread">
+    <section class="bench" aria-labelledby="try">
+      <div class="tiny"><h2 id="try">01 &nbsp; Try it here</h2><button class="link" id="reset">Reset ticket</button></div>
+      <div class="picks" role="group" aria-label="Opening behavior">
+        <button data-mode="early" aria-pressed="true">On press</button>
+        <button data-mode="wait" aria-pressed="false">450 ms guard</button>
+        <button data-mode="click" aria-pressed="false">On click</button>
+      </div>
+      <p class="hint" id="modeNote"></p>
+      <div class="desk">
+        <article class="ticket" id="ticket">
+          <div class="rail"><span>Night train</span><span>Passenger copy</span></div>
+          <div class="trip"><div><small>Harbor</small><b>HBR</b></div><span aria-hidden="true" class="line"></span><div><small>Grove</small><b>GRV</b></div></div>
+          <div class="rail facts"><span>Car <b>03</b></span><span>Seat <b>18A</b></span><span>Gate <b>12</b></span></div>
+          <div class="perforation"></div>
+          <div class="gate">
+            <button id="preview">Open ticket</button>
+            <button id="stamp" hidden>Stamp ticket</button>
+          </div>
+          <b class="ink" aria-hidden="true">Admit<br>one</b>
+        </article>
+      </div>
+      <p id="status" role="status">Closed. One activation should open it.</p>
+      <details open><summary>Live events on this ticket</summary><ol id="live"></ol></details>
+      <small>Local only. The log keeps event types and button roles. No coordinates, text entries, storage or network.</small>
+    </section>
+    <section class="samples" aria-labelledby="samples">
+      <div class="tiny"><h2 id="samples">02 &nbsp; Compare recorded runs</h2></div>
+      <div class="picks" role="group" aria-label="Recorded browser">
+        <button data-engine="chromium" aria-pressed="true">Chromium</button>
+        <button data-engine="webkit" aria-pressed="false">WebKit</button>
+      </div>
+      <div id="choiceBlock"><label for="sample">What did the driver do?</label>
+        <div class="select-wrap"><select id="sample"></select></div>
+      </div>
+      <div class="finding" id="finding" aria-live="polite"></div>
+      <div class="rail sub"><span>Recorded event order</span><span id="exampleId"></span></div>
+      <div class="columns" aria-hidden="true"><span>Event</span><span>Target</span><span>Via</span></div>
+      <div id="sequence"></div>
+      <label class="check"><input id="erase" type="checkbox"> Hide the driver’s input boundaries</label>
+      <p class="caption">A tap replayed by Playwright is one driver action. The page may receive more than one event. An isolated <code>click</code> does not tell us how many times someone tapped.</p>
+    </section>
+  </div>
+  <aside><h2>Read the two signals separately</h2><p>A browser event can report <code>mouse</code> after an emulated touch. Inspect the driver action and the actual ticket state before assigning a cause. Waiting 450 milliseconds can discard a genuine second tap. In this example, opening on the first native <code>click</code> preserves the next activation.</p></aside>
+  <footer>Original synthetic fixture · Generated and tested by OpenAI Codex · Apache-2.0 · <a href="README.md">Methods &amp; limits</a></footer>
+</main>
+</body>
+</html>

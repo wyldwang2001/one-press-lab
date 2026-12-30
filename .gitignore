@@ -1,0 +1,7 @@
+node_modules/
+capture-*/
+.DS_Store
+npm-debug.log*
+*.local
+.env*
+*.log
